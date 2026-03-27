@@ -1,0 +1,202 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "countryOrigin": "India",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 180,
+    "playerType": "Batsman",
+    "image": "https://placehold.co/300x300?text=Virat+Kohli"
+  },
+  {
+    "playerName": "Babar Azam",
+    "countryOrigin": "Pakistan",
+    "rating": 90,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Occasional off-spin",
+    "price": 150,
+    "playerType": "Batsman",
+    "image": "https://placehold.co/300x300?text=Babar+Azam"
+  },
+  {
+    "playerName": "Steve Smith",
+    "countryOrigin": "Australia",
+    "rating": 91,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Leg-spin (occasional)",
+    "price": 160,
+    "playerType": "Batsman",
+    "image": "https://placehold.co/300x300?text=Steve+Smith"
+  },
+  {
+    "playerName": "Joe Root",
+    "countryOrigin": "England",
+    "rating": 89,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Off-spin",
+    "price": 145,
+    "playerType": "Batsman",
+    "image": "https://placehold.co/300x300?text=Joe+Root"
+  },
+  {
+    "playerName": "David Warner",
+    "countryOrigin": "Australia",
+    "rating": 88,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Occasional leg-spin",
+    "price": 140,
+    "playerType": "Batsman",
+    "image": "https://placehold.co/300x300?text=David+Warner"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "countryOrigin": "New Zealand",
+    "rating": 90,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Off-spin",
+    "price": 155,
+    "playerType": "Batsman",
+    "image": "https://placehold.co/300x300?text=Kane+Williamson"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "countryOrigin": "India",
+    "rating": 91,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Off-spin (occasional)",
+    "price": 175,
+    "playerType": "Batsman",
+    "image": "https://placehold.co/300x300?text=Rohit+Sharma"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "countryOrigin": "South Africa",
+    "rating": 87,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Wicketkeeper",
+    "price": 130,
+    "playerType": "Wicketkeeper",
+    "image": "https://placehold.co/300x300?text=Quinton+de+Kock"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "countryOrigin": "England",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Wicketkeeper",
+    "price": 185,
+    "playerType": "Wicketkeeper",
+    "image": "https://placehold.co/300x300?text=Jos+Buttler"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "countryOrigin": "Bangladesh",
+    "rating": 93,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 175,
+    "playerType": "All-rounder",
+    "image": "https://placehold.co/300x300?text=Shakib+Al+Hasan"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "countryOrigin": "England",
+    "rating": 91,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 170,
+    "playerType": "All-rounder",
+    "image": "https://placehold.co/300x300?text=Ben+Stokes"
+  },
+  {
+    "playerName": "Andre Russell",
+    "countryOrigin": "West Indies",
+    "rating": 90,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 165,
+    "playerType": "All-rounder",
+    "image": "https://placehold.co/300x300?text=Andre+Russell"
+  },
+  {
+    "playerName": "Hardik Pandya",
+    "countryOrigin": "India",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 160,
+    "playerType": "All-rounder",
+    "image": "https://placehold.co/300x300?text=Hardik+Pandya"
+  },
+  {
+    "playerName": "Glenn Maxwell",
+    "countryOrigin": "Australia",
+    "rating": 89,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Off-spin",
+    "price": 155,
+    "playerType": "All-rounder",
+    "image": "https://placehold.co/300x300?text=Glenn+Maxwell"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "countryOrigin": "Afghanistan",
+    "rating": 91,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Leg-spin",
+    "price": 160,
+    "playerType": "Bowler",
+    "image": "https://placehold.co/300x300?text=Rashid+Khan"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "countryOrigin": "India",
+    "rating": 94,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 190,
+    "playerType": "Bowler",
+    "image": "https://placehold.co/300x300?text=Bumrah"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "countryOrigin": "Australia",
+    "rating": 90,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "price": 180,
+    "playerType": "Bowler",
+    "image": "https://placehold.co/300x300?text=Mitchell+Starc"
+  },
+  {
+    "playerName": "Kagiso Rabada",
+    "countryOrigin": "South Africa",
+    "rating": 89,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 170,
+    "playerType": "Bowler",
+    "image": "https://placehold.co/300x300?text=Kagiso+Rabada"
+  },
+  {
+    "playerName": "Trent Boult",
+    "countryOrigin": "New Zealand",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 150,
+    "playerType": "Bowler",
+    "image": "https://placehold.co/300x300?text=Trent+Boult"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "countryOrigin": "Australia",
+    "rating": 92,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 185,
+    "playerType": "Bowler",
+    "image": "https://placehold.co/300x300?text=Pat+Cummins"
+  }
+]
